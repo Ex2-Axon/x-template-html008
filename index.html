@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scorpio Metropolis</title>
+  <link rel="stylesheet" href="assets/tailwind.min.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="assets/load-components.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page-body">
+  <div data-include="components/header.html"></div>
+
+  <main class="site-main">
+    <section class="hero-section">
+      <div class="container hero-card">
+        <div class="hero-meta">
+          <div>
+            <p class="badge">WELCOME</p>
+            <h1 class="hero-title">SCORPIO METROPOLIS</h1>
+          </div>
+          <div class="hero-stats">
+            <p>ธาตุน้ำ • ดาวพลูโต • แมงป่องผู้ลึกลับ</p>
+          </div>
+        </div>
+        <p class="hero-copy">สำรวจมหานครราศีพิจิกที่สร้างจากพลังแห่งความลึกซึ้ง ความมุ่งมั่น และสัญชาตญาณ ดื่มด่ำกับเนื้อหาทั้งหมดในโหมดออฟไลน์ ไม่พึ่งพา CDN หรือฟอนต์ออนไลน์</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#city-map">สำรวจแผนที่เมือง</a>
+          <button class="button button-secondary" type="button" onclick="scrollToSection('oracle')">ผู้พิทักษ์ดวงดาว</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="city-map" class="section section-dark">
+      <div class="container section-heading">
+        <p class="badge">CITY MAP</p>
+        <h2>แผนที่เมือง</h2>
+        <p>เลือกย่านเพื่อดูรายละเอียดและความหมายของแต่ละพื้นที่ในมหานครพิจิก</p>
+      </div>
+
+      <div class="container card-grid">
+        <div class="card">
+          <h3>ย่านสำรวจ</h3>
+          <div class="district-tabs">
+            <button class="district-button active" id="btn-secret" type="button" onclick="selectDistrict('secret')">หอคอยความลับ</button>
+            <button class="district-button" id="btn-will" type="button" onclick="selectDistrict('will')">จัตุรัสนักสู้</button>
+            <button class="district-button" id="btn-water" type="button" onclick="selectDistrict('water')">อ่าวน้ำวน</button>
+            <button class="district-button" id="btn-change" type="button" onclick="selectDistrict('change')">วิหารพลูโต</button>
+          </div>
+        </div>
+
+        <div class="district-card" id="district-card">
+          <div class="district-header">
+            <div class="district-icon" id="district-icon">🔒</div>
+            <div>
+              <p class="badge" id="district-tag">เก็บงำความลึก</p>
+              <h3 id="district-title">หอคอยความลับแห่งพิจิก</h3>
+            </div>
+          </div>
+          <p id="district-desc">หอคอยโบราณอันยิ่งใหญ่ที่เก็บเรื่องลับและปกป้องจิตใจของผู้ที่มีความรู้สึกลึกซึ้ง</p>
+          <ul class="feature-list" id="district-features"></ul>
+          <div class="district-footer">
+            <span>ผู้พิทักษ์: <strong id="district-guardian">เลดี้ นิเวียร่า</strong></span>
+            <span id="district-vibe">ความเป็นส่วนตัว 100%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="character" class="section">
+      <div class="container section-heading">
+        <p class="badge">SCORPIO PROFILE</p>
+        <h2>อุปนิสัยชาวพิจิก</h2>
+        <p>ลักษณะเด่นของราศีพิจิกคือความลึกซึ้ง ชอบความจริง และไม่ยอมแพ้ง่าย ๆ</p>
+      </div>
+
+      <div class="container stats-grid">
+        <div class="stats-card">
+          <h3>สัญชาตญาณ</h3>
+          <p>ราศีพิจิกมีความสามารถพิเศษในการอ่านใจและจับความจริงที่คนอื่นมองไม่เห็น</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 98%"></div></div>
+        </div>
+        <div class="stats-card">
+          <h3>ความมุ่งมั่น</h3>
+          <p>มุ่งมั่นจนถึงที่สุด เมื่อเริ่มต้นแล้วจะเดินหน้าไม่หยุด</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 95%"></div></div>
+        </div>
+        <div class="stats-card">
+          <h3>ความเป็นส่วนตัว</h3>
+          <p>รักความลึกซึ้งและต้องการพื้นที่ส่วนตัวมากกว่าราศีอื่น</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 92%"></div></div>
+        </div>
+        <div class="stats-card">
+          <h3>ความแค้น</h3>
+          <p>ยากจะให้อภัยเมื่อถูกหักหลัง แต่หากให้อภัยแล้วจะซื่อสัตย์ตลอดไป</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compatibility" class="section section-dark">
+      <div class="container section-heading">
+        <p class="badge">COMPATIBILITY</p>
+        <h2>ความเข้ากันได้</h2>
+        <p>ดูคู่ที่เข้ากันได้ดีและคู่ที่ควรระวังสำหรับราศีพิจิก</p>
+      </div>
+
+      <div class="container compatibility-grid">
+        <div class="card">
+          <h3>คู่ที่เข้ากันได้ดี</h3>
+          <ul class="feature-list">
+            <li><span>♓</span> ราศีมีน - สายธาตุน้ำ เข้าใจลึกซึ้ง</li>
+            <li><span>♋</span> ราศีกรกฎ - ปกป้องและอบอุ่น</li>
+            <li><span>♉</span> ราศีพฤษภ - ตรงกันข้ามแต่ดึงดูด</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>คู่ที่ระวัง</h3>
+          <ul class="feature-list">
+            <li><span>♌</span> ราศีสิงห์ - ชนกันเรื่องอำนาจ</li>
+            <li><span>♈</span> ราศีเมษ - ไฟปะทะน้ำลึก</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="intuition-game" class="section">
+      <div class="container section-heading">
+        <p class="badge">INTUITION GAME</p>
+        <h2>มินิเกมสัญชาตญาณ</h2>
+        <p>เลือกลูกแก้วที่คุณคิดว่าเป็นอัญมณีพลูโต แล้วทดสอบสัญชาตญาณพิจิกของคุณ</p>
+      </div>
+
+      <div class="container card-grid">
+        <div class="game-panel">
+          <div class="orb-grid">
+            <button class="orb-button" onclick="playIntuition(1)">🔮<span>ลูกแก้ว 1</span></button>
+            <button class="orb-button" onclick="playIntuition(2)">🔮<span>ลูกแก้ว 2</span></button>
+            <button class="orb-button" onclick="playIntuition(3)">🔮<span>ลูกแก้ว 3</span></button>
+          </div>
+          <div class="game-status" id="game-status">
+            <p id="game-message">เลือกลูกแก้วเพื่อเริ่มทดสอบ</p>
+            <p class="offline-note">คะแนนปัจจุบัน: <strong id="score-val">0</strong></p>
+            <button class="button button-secondary" onclick="resetGame()" type="button">เริ่มใหม่</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="oracle" class="section section-dark">
+      <div class="container section-heading">
+        <p class="badge">STAR GUARDIAN</p>
+        <h2>ผู้พิทักษ์ดวงดาว</h2>
+        <p>หน้าเว็บจำลองการสนทนาและการสร้างภาพแบบออฟไลน์ โดยไม่ต้องเชื่อมต่อ API ภายนอก</p>
+      </div>
+
+      <div class="container card-grid">
+        <div class="chat-panel">
+          <h3>ผู้พิทักษ์พิจิก</h3>
+          <div class="chat-history" id="chat-history"></div>
+          <div class="input-row">
+            <input id="chat-input" type="text" placeholder="พิมพ์คำถามเกี่ยวกับดวงชะตาพิจิก...">
+            <button class="button button-primary" type="button" onclick="sendMessage()">ส่งคำถาม</button>
+          </div>
+          <div class="button-row">
+            <button class="button button-secondary" type="button" onclick="setQuickQuestion('นิสัยลึกๆ ของชาวพิจิกคืออะไร?')">นิสัยลึก</button>
+            <button class="button button-secondary" type="button" onclick="setQuickQuestion('ชาวพิจิกควรระวังเรื่องอะไรในความสัมพันธ์?')">คำแนะนำความรัก</button>
+          </div>
+        </div>
+
+        <div class="image-panel">
+          <h3>ภาพผู้พิทักษ์</h3>
+          <div class="image-placeholder" id="image-placeholder">
+            <p>สร้างภาพจำลองของมหานครพิจิกด้วยคำสั่งของคุณ</p>
+          </div>
+          <div class="input-row">
+            <input id="image-prompt" type="text" placeholder="พิมพ์คำสั่งภาพ เช่น วิหารพลูโตใต้แสงดาว...">
+            <button class="button button-primary" type="button" onclick="generateImage()">สร้างภาพ</button>
+          </div>
+          <p class="offline-note">การสร้างภาพนี้เป็นการจำลองภายในและทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="components/footer.html"></div>
+
+  <!-- GDPR/PDPA Cookie Banner -->
+  <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-[100] transform translate-y-full transition-transform duration-700 ease-in-out">
+      <div class="bg-slate-900 border-t border-slate-800 shadow-2xl p-4 sm:p-6 text-slate-100" style="font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">
+          <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex-1 text-center sm:text-left">
+                  <h3 class="text-sm font-semibold mb-1 flex items-center justify-center sm:justify-start gap-2">
+                      <i class="fa-solid fa-cookie-bite text-teal-400"></i> นโยบายการใช้คุกกี้ (Cookie Notice)
+                  </h3>
+                  <p class="text-xs text-slate-400 m-0">
+                      เว็บไซต์นี้ใช้คุกกี้เพื่อนำเสนอประสบการณ์ที่ดีที่สุดสำหรับคุณ การใช้งานเว็บไซต์นี้ต่อไปถือเป็นการยอมรับนโยบายการใช้งานคุกกี้ของเรา
+                      <a href="https://microtronic-thailand.github.io/privacy-policy/?lang=en" target="_blank" class="text-teal-400 hover:underline">อ่านรายละเอียดเพิ่มเติม</a>
+                  </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-center sm:justify-end gap-3">
+                  <button id="btn-cookie-settings" class="text-xs font-medium text-slate-300 hover:text-white px-3 py-2 transition-colors border-0 bg-transparent">
+                      Cookies Settings
+                  </button>
+                  <button id="btn-cookie-reject" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 hover:border-slate-600 px-4 py-2 rounded-lg transition-all">
+                      Reject All
+                  </button>
+                  <button id="btn-cookie-accept" class="text-xs font-medium bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 text-slate-950 shadow-lg px-4 py-2 rounded-lg transition-all border-0">
+                      Accept All
+                  </button>
+                  <button id="btn-cookie-close" class="ml-2 text-slate-500 hover:text-slate-300 transition-colors border-0 bg-transparent">
+                      <i class="fa-solid fa-times"></i>
+                  </button>
+              </div>
+          </div>
+      </div>
+  </div>
+
+  <script>
+      // Cookie Banner Script
+      document.addEventListener('DOMContentLoaded', () => {
+          const banner = document.getElementById('cookie-banner');
+          const acceptBtn = document.getElementById('btn-cookie-accept');
+          const rejectBtn = document.getElementById('btn-cookie-reject');
+          const closeBtn = document.getElementById('btn-cookie-close');
+          const settingsBtn = document.getElementById('btn-cookie-settings');
+
+          if (!localStorage.getItem('cookies-accepted')) {
+              setTimeout(() => {
+                  banner.classList.remove('translate-y-full');
+              }, 1000);
+          }
+
+          const dismissBanner = () => {
+              banner.classList.add('translate-y-full');
+          };
+
+          acceptBtn.addEventListener('click', () => {
+              localStorage.setItem('cookies-accepted', 'true');
+              dismissBanner();
+          });
+
+          rejectBtn.addEventListener('click', () => {
+              localStorage.setItem('cookies-accepted', 'false');
+              dismissBanner();
+          });
+
+          closeBtn.addEventListener('click', dismissBanner);
+          settingsBtn.addEventListener('click', () => {
+              alert('ระบบการตั้งค่าคุกกี้กำลังถูกจัดเตรียม');
+          });
+      });
+  </script>
+</body>
+</html>
